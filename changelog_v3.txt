@@ -1,3 +1,5 @@
+- Connect Wi-Fi opens a window when no password is saved (Wi-Fi name, Scan, Test, password, Save & Connect)
+- IMPORTANT: Share and Wi-Fi passwords are no longer built into the program - type them once (saved on the USB in share_settings.txt)
 - Overview tiles stay green after a click until the tool is closed; Export SN tiles turn green only after a successful export
 - Display: native resolution is read only from the monitors connected now (unplugged monitors no longer count); extra monitors are listed (2nd, 3rd ...)
 - RAM row: also shows the slot of each memory module
