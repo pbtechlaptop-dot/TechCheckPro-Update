@@ -1,10 +1,1 @@
-- Header disk temperature now follows the Windows disk and also works for SATA drives (shown as NVMe, SSD or HDD)
-- New Guide button (book icon, next to UEFI): opens the online how-to guide in the browser (needs network)
-- Connect Wi-Fi opens a window when no password is saved (Wi-Fi name, Scan, Test, password, Save & Connect)
-- IMPORTANT: Share and Wi-Fi passwords are no longer built into the program - type them once (saved on the USB in share_settings.txt)
-- Overview tiles stay green after a click until the tool is closed; Export SN tiles turn green only after a successful export
-- Display: native resolution is read only from the monitors connected now (unplugged monitors no longer count); extra monitors are listed (2nd, 3rd ...)
-- RAM row: also shows the slot of each memory module
-- Hardware & System: RAM / XMP row (shows the real running speed and whether XMP / EXPO is on); NPU shows N/A when there is none
-- Customize Overview: slot buttons readable in the dark theme, the chosen column count is highlighted
-- Overview: the tiles are now customizable (always 5 x 3): choose the Quick Tests / Tools split and the function of each slot in System Setting > Customize Overview
+- Export SN shows the Total (highest number in the list); exporting the same PC again now updates its line (battery health, date) instead of skipping it
